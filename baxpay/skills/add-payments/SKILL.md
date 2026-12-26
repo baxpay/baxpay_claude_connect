@@ -5,7 +5,7 @@ description: Adds BaxPay payments to a shop, a site or an app, then tries them i
 
 # Add BaxPay payments
 
-The BaxPay tools read the guides and try payments with test cards. When they are not there, read https://docs.baxpay.com/llms.txt and the pages it lists, and tell the user that nothing was tried in the sandbox.
+The BaxPay tools read the guides and try payments with test cards. When they are not there, the same guides are on the web, listed at https://docs.baxpay.com/llms.txt: use them as documentation, and tell the user that nothing was tried in the sandbox.
 
 ## 1. Look at the project
 

@@ -5,7 +5,7 @@ description: Finds why a BaxPay call, payment, refund or webhook doesn't work. U
 
 # Find what is wrong with a BaxPay payment
 
-Compare what BaxPay recorded with what the project's code does: one alone misleads. When the BaxPay tools are not there, ask the user for the error's `code`, `message` and `requestId`, and read https://docs.baxpay.com/errors/index.md.
+Compare what BaxPay recorded with what the project's code does: one alone misleads. When the BaxPay tools are not there, ask the user for the error's `code`, `message` and `requestId`, and find it in the list of errors: https://docs.baxpay.com/errors/index.md.
 
 Use `check_connection` first. The tools have a key of their own: it must be of the same mode as the project's, and of the same business. If the project's calls are not in `find_api_requests`, it isn't.
 

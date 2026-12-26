@@ -5,7 +5,14 @@
   "description": "Add BaxPay payments to a shop, a site or an app, and try them with test cards in the sandbox. It never moves real money.",
   "author": { "name": "BaxPay", "email": "developers@baxpay.com", "url": "https://baxpay.com" },
   "homepage": "https://docs.baxpay.com",
+  "repository": "https://github.com/baxpay/baxpay_claude_connect",
   "license": "MIT",
+  "icon": "./icon.png",
+  "documentationUrl": "https://docs.baxpay.com/",
+  "supportUrl": "https://baxpay.com/en/contact/",
+  "privacyPolicyUrl": "https://baxpay.com/en/legal/privacy/",
+  "termsOfServiceUrl": "https://baxpay.com/en/legal/terms/",
+  "network": { "hosts": ["docs.baxpay.com", "sandbox-api.baxpay.com", "api.baxpay.com"] },
   "keywords": ["payments", "checkout", "refunds", "webhooks", "sandbox"],
   "userConfig": {
     "api_key": {

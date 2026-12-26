@@ -3,7 +3,7 @@
 Ask Claude to add payments to your shop, your site or your app. It reads BaxPay's guides, writes the code, and tries it in the sandbox with test cards.
 
 <p>
-  <img src=".github/cover.webp" alt="Claude adds BaxPay to a shop, then tries a card that is declined and one that pays" width="100%">
+  <img src="baxpay/cover.webp" alt="Claude adds BaxPay to a shop, then tries a card that is declined and one that pays" width="100%">
 </p>
 
 - **It reads before it writes**: the current guide, instead of what it remembers.
@@ -22,7 +22,7 @@ Ask Claude to add payments to your shop, your site or your app. It reads BaxPay'
 
 - [Claude Code](https://code.claude.com/docs).
 - [Node.js](https://nodejs.org) 22 or later. `node --version` tells you.
-- To try payments: a [BaxPay Business](https://baxpay.com) account, and a test key from the [developer portal](https://docs.baxpay.com/developer-portal/). It starts with `bx_test_`.
+- To try payments: a [BaxPay Business](https://baxpay.com) account, and a test key from the [developer portal](https://docs.baxpay.com/developer-portal/). It starts with `bx_test_`. New accounts open on 15 January 2027.
 
 Without a key, Claude can already search and read the guides.
 
@@ -38,6 +38,12 @@ In Claude Code, add this repository, then install the plugin:
 
 ```text
 /plugin install baxpay@baxpay
+```
+
+With Claude Code 2.1.275 or later, one line does both:
+
+```text
+/plugin install baxpay --marketplace baxpay/baxpay_claude_connect
 ```
 
 If Claude Code asks who the plugin is for, choose **Install for you**. Then it opens this box:
@@ -180,6 +186,7 @@ Go back to a test key for your daily work.
 
 - **Where the key is**: in Claude Code's credential store, on your computer. It goes to BaxPay and nowhere else, and is never in an answer.
 - **Where the tools go**: to BaxPay's API with your key, and to docs.baxpay.com without it. They download no code and keep nothing on your disk.
+- **What BaxPay keeps**: each call made with your key is in your [request log](https://docs.baxpay.com/conventions/#request-log) for 30 days: its address, its result, the time and your IP address. Never what was sent.
 - **Where the answers go**: into your conversation, so to Anthropic, or to the company through which you use Claude.
 - **Texts can lie**: a name or a description typed by a customer could try to give orders to Claude. The tools mark these texts as data. Let Claude ask you before it uses a tool that changes something.
 - **You can stop it at any time**: revoke the key in the developer portal.
