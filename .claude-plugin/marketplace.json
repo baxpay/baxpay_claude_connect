@@ -1,0 +1,12 @@
+{
+  "name": "baxpay",
+  "owner": { "name": "BaxPay", "email": "developers@baxpay.com" },
+  "metadata": { "description": "BaxPay for Claude." },
+  "plugins": [
+    {
+      "name": "baxpay",
+      "source": "./baxpay",
+      "description": "Add BaxPay payments to a shop, a site or an app, and try them with test cards in the sandbox."
+    }
+  ]
+}

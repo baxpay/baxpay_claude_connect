@@ -1,0 +1,25 @@
+{
+  "name": "baxpay",
+  "displayName": "BaxPay",
+  "version": "1.0.1",
+  "description": "Add BaxPay payments to a shop, a site or an app, and try them with test cards in the sandbox. It never moves real money.",
+  "author": { "name": "BaxPay", "email": "developers@baxpay.com", "url": "https://baxpay.com" },
+  "homepage": "https://docs.baxpay.com",
+  "license": "MIT",
+  "keywords": ["payments", "checkout", "refunds", "webhooks", "sandbox"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "BaxPay test key",
+      "description": "Starts with bx_test_. Make one in the developer portal: https://developers.baxpay.com. Leave it empty to read the guides only.",
+      "sensitive": true,
+      "default": ""
+    },
+    "look_at_live": {
+      "type": "boolean",
+      "title": "Look at live payments",
+      "description": "Only for a live key (bx_live_) whose permissions are all on Read. Claude can look at real payments, and change nothing.",
+      "default": false
+    }
+  }
+}
