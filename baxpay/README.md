@@ -43,6 +43,6 @@ With a live key, the tools only look. They can't create, pay, refund or send any
 - BaxPay isn't in the list of `/mcp`: check that `node --version` says 22 or later, then restart Claude Code.
 - `API_KEY_PERMISSION`: change the permissions of the key in the developer portal.
 
-Questions, and security problems: developers@baxpay.com. Guides: [docs.baxpay.com](https://docs.baxpay.com).
+Questions: developers@baxpay.com. A security problem: security@baxpay.com. Guides: [docs.baxpay.com](https://docs.baxpay.com).
 
 MIT licence. The licences of the libraries in `server/` are in `server/LICENSES.txt`.
