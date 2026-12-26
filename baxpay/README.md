@@ -2,7 +2,7 @@
 
 Ask Claude to add [BaxPay](https://baxpay.com) payments to your shop, your site or your app. It reads the guides, writes the code, then tries it in the sandbox with test cards.
 
-![Claude adds BaxPay to a shop, then tries a card that is declined and one that pays](./cover.webp)
+![Claude adds BaxPay to a shop, then tries a card that is declined and one that pays](https://raw.githubusercontent.com/baxpay/baxpay_claude_connect/main/cover.webp)
 
 - **It reads before it writes**: the current guide, instead of what it remembers.
 - **It tries what it wrote**: a declined card, a card that pays, a refund, and what your shop does each time.

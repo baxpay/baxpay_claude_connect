@@ -13,7 +13,7 @@ import {
   SUPPORTED_PROTOCOL_VERSIONS,
   TRACEPARENT_META_KEY,
   TRACESTATE_META_KEY
-} from "./lib-PQN2BWOK.mjs";
+} from "./lib-4RNVAWV3.mjs";
 import {
   _enum,
   _null,
@@ -37,7 +37,7 @@ import {
   toJSONSchema,
   union,
   unknown
-} from "./lib-DTCL346W.mjs";
+} from "./lib-K2O3S2KO.mjs";
 import {
   SpanKind,
   SpanStatusCode,

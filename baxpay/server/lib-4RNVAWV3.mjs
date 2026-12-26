@@ -19,7 +19,7 @@ import {
   string,
   union,
   unknown
-} from "./lib-DTCL346W.mjs";
+} from "./lib-K2O3S2KO.mjs";
 
 // @modelcontextprotocol/core/dist/schemas-BYQFHtSy.mjs
 var LATEST_PROTOCOL_VERSION = "2025-11-25";

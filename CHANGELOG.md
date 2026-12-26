@@ -2,7 +2,7 @@
 
 ## Next
 
-- The plugin for Claude hands the key over under the name that Claude's directory accepts, and never takes one that lies in the environment. Nothing changes in the package for other assistants.
+- The plugin for Claude hands the key over under the name that Claude's directory accepts, and never looks at one that lies in the environment. Nothing changes in the package for other assistants.
 
 ## 1.0.1
 

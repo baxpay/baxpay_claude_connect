@@ -3,7 +3,7 @@
 Ask Claude to add payments to your shop, your site or your app. It reads BaxPay's guides, writes the code, and tries it in the sandbox with test cards.
 
 <p>
-  <img src="baxpay/cover.webp" alt="Claude adds BaxPay to a shop, then tries a card that is declined and one that pays" width="100%">
+  <img src="cover.webp" alt="Claude adds BaxPay to a shop, then tries a card that is declined and one that pays" width="100%">
 </p>
 
 - **It reads before it writes**: the current guide, instead of what it remembers.
