@@ -4,8 +4,8 @@
       "command": "node",
       "args": ["${CLAUDE_PLUGIN_ROOT}/server/baxpay-mcp.mjs"],
       "env": {
-        "BAXPAY_API_KEY": "${user_config.api_key}",
-        "BAXPAY_LIVE": "${user_config.look_at_live}"
+        "CLAUDE_PLUGIN_OPTION_API_KEY": "${user_config.api_key}",
+        "CLAUDE_PLUGIN_OPTION_LOOK_AT_LIVE": "${user_config.look_at_live}"
       }
     }
   }

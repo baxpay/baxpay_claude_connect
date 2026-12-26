@@ -71,7 +71,7 @@ With a live key, the tools only look. They can't create, pay, refund or send any
 
 ## Your data
 
-- **Where the program goes**: to BaxPay's API with your key, and to docs.baxpay.com without it. Nowhere else. It downloads no code and keeps nothing on your disk.
+- **Where the program goes**: to BaxPay's API with your key (sandbox-api.baxpay.com with a test key, api.baxpay.com with a live one), and to docs.baxpay.com without it. Nowhere else. It downloads no code and keeps nothing on your disk.
 - **What BaxPay keeps**: each call made with your key is in your [request log](https://docs.baxpay.com/conventions/#request-log) for 30 days: its address, its result, the time and your IP address. Never what was sent.
 - **Where the key is**: in Claude Code's credential store. The tools never show it.
 - **What Claude sees**: what the tools answer. Customers' names, emails, phone numbers and addresses are left out, and so are the descriptions of live payments.

@@ -831,10 +831,11 @@ function local(address2) {
 }
 function fromEnvironment(env, version) {
   const docs = new Docs({ baseUrl: local(env.BAXPAY_DOCS_URL) });
-  const key = env.BAXPAY_API_KEY?.trim();
+  const key = (env.CLAUDE_PLUGIN_OPTION_API_KEY ?? env.BAXPAY_API_KEY)?.trim();
+  const live = (env.CLAUDE_PLUGIN_OPTION_LOOK_AT_LIVE ?? env.BAXPAY_LIVE)?.trim().toLowerCase();
   if (!key) return { version, docs, account: { closed: "NO_KEY" } };
   if (!/^bx_(test|live)_[A-Za-z0-9]+$/.test(key)) return { version, docs, account: { closed: "BAD_KEY" } };
-  if (key.startsWith("bx_live_") && !["read", "true"].includes(env.BAXPAY_LIVE?.trim().toLowerCase() ?? "")) return { version, docs, account: { closed: "LIVE_KEY_OFF" } };
+  if (key.startsWith("bx_live_") && !["read", "true"].includes(live ?? "")) return { version, docs, account: { closed: "LIVE_KEY_OFF" } };
   return { version, docs, account: { api: new Api({ key, version, baseUrl: local(env.BAXPAY_API_URL) }) } };
 }
 
